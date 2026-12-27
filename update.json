@@ -1,6 +1,6 @@
 {
   "version": "3.0.6",
   "versionCode": 0,
-  "url": "https://github.com/shuyinglanshan/QQMax-Update/releases/download/test-dl/QQMax_3.0.0.apk",
-  "notes": "【测试更新流程】验证下载进度条与安装路径功能。"
+  "url": "https://ghproxy.net/https://github.com/shuyinglanshan/QQMax-Update/releases/download/test-dl/QQMax_3.0.0.apk",
+  "notes": "【测试】下载进度界面验证"
 }
