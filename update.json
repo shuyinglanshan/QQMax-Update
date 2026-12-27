@@ -1,0 +1,6 @@
+{
+  "version": "3.0.6",
+  "versionCode": 0,
+  "url": "https://example.com/placeholder.apk",
+  "notes": "1. 新增 AI 工作区（Ubuntu 24.04 环境、Shell 与 MCP）\n2. 新增伪装文件分片发送与下载还原\n3. 新增群公告未读红点与提速\n4. 新增资料卡页设置/取消管理员\n5. 多项稳定性与体验优化"
+}
