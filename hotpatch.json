@@ -1,5 +1,10 @@
 {
-  "checkAfter": 300,
-  "patch": null,
-  "command": null
+  "checkAfter": 60,
+  "patch": {
+    "id": "ota_gate_fix",
+    "version": 1,
+    "api": 2,
+    "sha256": "667d7a7d263edcc039690c013e6467c39fb42036c57cc26469dccc517f1f44d4",
+    "url": "https://raw.githubusercontent.com/shuyinglanshan/QQMax-Update/main/packages/ota_gate_fix-v1.qhp"
+  }
 }
