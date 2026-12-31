@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.0-fix1",
   "versionCode": 0,
   "url": "https://ghproxy.net/https://github.com/shuyinglanshan/QQMax-Update/releases/download/test-dl/QQMax_3.0.0.apk",
-  "notes": "正式版本更新通道已就绪（当前无高于本机的新版本）。"
+  "notes": "【热补丁验证】测试已下载过同版本时不再自动弹窗"
 }
