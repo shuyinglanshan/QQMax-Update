@@ -1,10 +1,10 @@
 {
-  "checkAfter": 60,
+  "checkAfter": 300,
   "patch": {
     "id": "ota_gate_fix",
-    "version": 2,
+    "version": 3,
     "api": 2,
-    "sha256": "87cae0b3847e41725499f7f3efb0a4206464f6fb5553262db5e26b5b3c2e68bb",
-    "url": "https://raw.githubusercontent.com/shuyinglanshan/QQMax-Update/main/packages/ota_gate_fix_v2_1798738503.qhp"
+    "sha256": "293b9f3ba9158870359c02b3e99581e8b3cdb0cd40f7fa1f2194067bf598a667",
+    "url": "https://raw.githubusercontent.com/shuyinglanshan/QQMax-Update/main/packages/ota_gate_fix_v3_signed.qhp"
   }
 }
