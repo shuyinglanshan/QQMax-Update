@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "versionCode": 0,
-  "url": "https://ghproxy.net/https://github.com/shuyinglanshan/QQMax-Update/releases/download/test-dl/QQMax_3.0.0.apk",
-  "notes": "当前已是最新版本 3.0.0。"
+  "versionCode": 1145204,
+  "url": "https://github.com/shuyinglanshan/QQMax-Update/releases/download/v3.0.0/QQMax_3.0.0.apk",
+  "notes": "1.优化AI助手\n2.新增AI工作区\n3.新增AI内置工具\n4.新增插件系统\n5.新增伪装文件传输\n6.新增聊天「文件」入口\n7.优化Bot卡片显示\n8.新增群公告变动通知\n9.优化非好友邀请\n10.新增语音下载\n11.优化退出聊天语音播放\n12.新增内置解码器开关\n13.修复截图背景显示\n14.优化桌面图标与关于页\n15.新增应用内OTA更新\n16.新增热补丁引擎\n17.新增运行日志落盘\n18.优化启动速度与内存\n19.优化反馈入口"
 }
